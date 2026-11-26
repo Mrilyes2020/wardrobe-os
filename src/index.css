@@ -1,0 +1,189 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+
+    /* Apple / Notion / Linear-inspired Light Palette */
+    --background: 0 0% 98.5%;
+    --foreground: 224 14% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 224 14% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 14% 12%;
+
+    --primary: 224 20% 14%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 220 14% 95%;
+    --secondary-foreground: 224 14% 18%;
+
+    --muted: 220 14% 95%;
+    --muted-foreground: 220 9% 46%;
+
+    --accent: 220 16% 93%;
+    --accent-foreground: 224 14% 14%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 220 13% 90%;
+    --input: 220 13% 88%;
+    --ring: 224 20% 24%;
+
+    --radius: 0.75rem;
+
+    /* Semantic Wardrobe Status Tokens */
+    /* Green = Clean */
+    --status-clean: 142 71% 36%;
+    --status-clean-foreground: 142 76% 24%;
+    --status-clean-bg: 142 76% 94%;
+
+    /* Orange = Needs wash soon */
+    --status-warning: 32 95% 44%;
+    --status-warning-foreground: 28 90% 28%;
+    --status-warning-bg: 38 96% 92%;
+
+    /* Red = Dirty */
+    --status-dirty: 0 74% 50%;
+    --status-dirty-foreground: 0 74% 35%;
+    --status-dirty-bg: 0 86% 95%;
+
+    /* Blue = At home */
+    --status-home: 217 91% 53%;
+    --status-home-foreground: 221 83% 38%;
+    --status-home-bg: 214 95% 94%;
+
+    /* Purple = Wearing */
+    --status-wearing: 262 83% 58%;
+    --status-wearing-foreground: 263 70% 42%;
+    --status-wearing-bg: 263 85% 95%;
+  }
+
+  .dark {
+    color-scheme: dark;
+
+    /* Apple / Notion / Linear-inspired Dark Palette */
+    --background: 225 18% 7%;
+    --foreground: 210 20% 96%;
+
+    --card: 225 16% 10%;
+    --card-foreground: 210 20% 96%;
+
+    --popover: 225 16% 10%;
+    --popover-foreground: 210 20% 96%;
+
+    --primary: 210 20% 96%;
+    --primary-foreground: 225 18% 9%;
+
+    --secondary: 225 14% 15%;
+    --secondary-foreground: 210 20% 92%;
+
+    --muted: 225 14% 15%;
+    --muted-foreground: 218 11% 62%;
+
+    --accent: 225 14% 18%;
+    --accent-foreground: 210 20% 96%;
+
+    --destructive: 0 68% 54%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 225 13% 18%;
+    --input: 225 13% 20%;
+    --ring: 215 20% 75%;
+
+    /* Dark Mode Semantic Status Tokens */
+    --status-clean: 142 65% 48%;
+    --status-clean-foreground: 142 72% 76%;
+    --status-clean-bg: 142 45% 16%;
+
+    --status-warning: 34 92% 54%;
+    --status-warning-foreground: 38 95% 78%;
+    --status-warning-bg: 32 55% 16%;
+
+    --status-dirty: 0 78% 60%;
+    --status-dirty-foreground: 0 85% 80%;
+    --status-dirty-bg: 0 52% 17%;
+
+    --status-home: 217 91% 62%;
+    --status-home-foreground: 214 95% 80%;
+    --status-home-bg: 217 50% 18%;
+
+    --status-wearing: 263 85% 68%;
+    --status-wearing-foreground: 263 90% 84%;
+    --status-wearing-bg: 263 48% 19%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    direction: rtl;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-tight;
+  }
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .pb-safe {
+    padding-bottom: max(env(safe-area-inset-bottom), 0.75rem);
+  }
+
+  .pt-safe {
+    padding-top: max(env(safe-area-inset-top), 0.5rem);
+  }
+
+  .surface-transition {
+    @apply transition-all duration-200 ease-out;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Subtle Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.45);
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Wardrobe OS — خزانتي الذكية",
+  "short_name": "خزانتي",
+  "description": "نظام إدارة خزانة الملابس الذكي والغسيل والسفر بين الإقامة الجامعية والبيت",
+  "start_url": "/",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#fafafa",
+  "theme_color": "#18181b",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="wardrobe-grad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#3f3f46" />
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="16" y1="24" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#wardrobe-grad)" />
+  <path
+    d="M32 15.5c-2.485 0-4.5 2.015-4.5 4.5 0 1.48.716 2.794 1.822 3.615L32 25.5"
+    stroke="#fafafa"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M32 25.5L15.4 37.35C13.75 38.53 14.58 41.2 16.61 41.2h30.78c2.03 0 2.86-2.67 1.21-3.85L32 25.5z"
+    stroke="url(#accent-grad)"
+    stroke-width="3.2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M23 47.5h18"
+    stroke="#fafafa"
+    stroke-opacity="0.7"
+    stroke-width="2.6"
+    stroke-linecap="round"
+  />
+</svg>
